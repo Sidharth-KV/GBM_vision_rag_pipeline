@@ -1,4 +1,18 @@
-models
+
+# Virtual environment
+myenv/
+
+# Model weights
+models/
+
+# Python cache
+__pycache__/
+*.py[cod]
+comp1/__pycache__/
+comp2/__pycache__/
+comp3/__pycache__/
+
+# RAG index and generated data
 comp2/cgga.index
 comp2/CGGA.mRNAseq_325_clinical.20200506.txt
 comp2/CGGA.mRNAseq_693_clinical.20200506.txt
@@ -6,7 +20,22 @@ comp2/documents.pkl
 comp2/embeddings.npy
 comp2/metadata.pkl
 comp2/vision_rag_output.json
-myenv
-comp3/__pycache__
-comp2/__pycache__
-comp1/__pycache__
+
+# Uploaded MRI data
+uploads/
+*.nii
+*.nii.gz
+*.dcm
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Checkpoints and model files
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Jupyter
+.ipynb_checkpoints/
